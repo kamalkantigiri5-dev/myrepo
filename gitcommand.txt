@@ -1,0 +1,65 @@
+ 2 python testing.py                                                                                                                                                         
+   3 ls -l                                                                                                                                                                     
+   4 ls                                                                                                                                                                        
+   5 ls -l                                                                                                                                                                     
+   6 rm testing.py                                                                                                                                                             
+   7 ls                                                                                                                                                                        
+   8 ls -l                                                                                                                                                                     
+   9 ll                                                                                                                                                                        
+  10 git init                                                                                                                                                                  
+  11 ls                                                                                                                                                                        
+  12 dir                                                                                                                                                                       
+  13 git init                                                                                                                                                                  
+  14 dir                                                                                                                                                                       
+  15 clear                                                                                                                                                                     
+  16 git status                                                                                                                                                                
+  17 dir                                                                                                                                                                       
+  18 ls                                                                                                                                                                        
+  19 get status                                                                                                                                                                
+  20 git status                                                                                                                                                                
+  21 clear                                                                                                                                                                     
+  22 git status                                                                                                                                                                
+  23 git add testing.py                                                                                                                                                        
+  24 git status                                                                                                                                                                
+  25 git rm --cached testing.py                                                                                                                                                
+  26 git status                                                                                                                                                                
+  27 git add testing.py                                                                                                                                                        
+  28 git status                                                                                                                                                                
+  29 git rm --cached testing.py                                                                                                                                                
+  30 git status                                                                                                                                                                
+  31 git add .                                                                                                                                                                 
+  32 git status                                                                                                                                                                
+  33 git commit -m "added testing file"                                                                                                                                        
+  34 git status                                                                                                                                                                
+  35 git commit -m "added testing files"                                                                                                                                       
+  36 ls                                                                                                                                                                        
+  37 pwd                                                                                                                                                                       
+  38 git status                                                                                                                                                                
+  39  git commit -m"added testing files"                                                                                                                                       
+  40 git status                                                                                                                                                                
+  41 git commit -m "Add testing.py"                                                                                                                                            
+  42 git status                                                                                                                                                                
+  43 git commit -m "Add testing.py"...                                                                                                                                         
+  44 git status                                                                                                                                                                
+  45 git commit -m "Add testing.py"...                                                                                                                                         
+  46 git config --global user.name "Kamal"...                                                                                                                                  
+  47 git status                                                                                                                                                                
+  48 git config --global user.email "kamalkantigiri5@example.com"                                                                                                              
+  49 ls                                                                                                                                                                        
+  50 git commit -m "Add testing.py"                                                                                                                                            
+  51 git status                                                                                                                                                                
+  52 rm testing.py                                                                                                                                                             
+  53 git status                                                                                                                                                                
+  54 git replace                                                                                                                                                               
+  55 git restore testing.py                                                                                                                                                    
+  56 git status                                                                                                                                                                
+  57 git config --globel user.name "Kamal"                                                                                                                                     
+  58 git config --globel user.email "kamalkantigiri5@example.com"                                                                                                              
+  59 git commit -m "add testing.py"                                                                                                                                            
+  60 git status                                                                                                                                                                
+  61 ls                                                                                                                                                                        
+  62 rm testing.py                                                                                                                                                             
+  63 git status                                                                                                                                                                
+  64 git restore testing.py                                                                                                                                                    
+  65 clear                                                                                                                                                                     
+  66 git history                                  
